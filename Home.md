@@ -1,4 +1,1 @@
 # vx-dungeon
-
-## Use cases:
-* 
